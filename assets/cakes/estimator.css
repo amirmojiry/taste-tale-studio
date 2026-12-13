@@ -1,0 +1,104 @@
+.cakes{background:#f2eee3;border-top:1px solid var(--line);padding:clamp(38px,5vw,76px) 0}
+.cake-layout{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:26px clamp(40px,7vw,98px);max-width:1180px;align-items:start}
+.cake-intro,.cake-choices{grid-column:2;min-width:0}
+.cake-intro .section-index{margin-bottom:13px}
+.cake-intro h2{font-size:clamp(50px,5.25vw,78px)}
+.cake-intro h2 em,.cake-example em,.cake-choices a:not(.button){color:var(--rust)}
+.cake-intro>p:last-child,.cake-detail,.cake-help,.cake-fallback{color:var(--muted);font-size:13px;line-height:1.6;margin-top:12px}
+.cake-example{grid-area:1/1/3/2;position:sticky;top:125px;align-self:start}
+.cake-frame{background:var(--paper-deep);height:clamp(410px,calc(100svh - 220px),688px);overflow:hidden}
+.cake-frame img{width:100%;height:100%;object-fit:cover;object-position:50% 54%}
+.cake-example figcaption{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:14px;flex-wrap:wrap}
+.cake-example .eyebrow{font-size:9px}
+.cake-example em{font-size:21px;line-height:1.2}
+.cake-choices a:not(.button){text-decoration:underline;text-underline-offset:3px}
+#cake-form{display:grid;gap:18px}
+.cake-guests{display:flex;justify-content:space-between;align-items:center;border-block:1px solid #ccc9ba;padding:14px 0;gap:8px}
+.cake-guests label,.cake-choices legend{font-weight:600;font-size:14px;line-height:1.5}
+#cake-limits,.cake-help,#cake-copy-status,.cake-error{font-size:12px;color:var(--muted)}
+.cake-counter{display:flex;align-items:center}
+.cake-counter button{background:transparent;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid #bcbfb2}
+.cake-counter button:disabled{opacity:.42}
+.cake-counter input{font:400 27px/1.2 var(--serif);width:60px;color:var(--ink);background:none;border:none;text-align:center;appearance:textfield;-moz-appearance:textfield}
+.cake-counter input::-webkit-inner-spin-button,.cake-counter input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.cake-choices fieldset{margin:0;padding:0;border:none;min-inline-size:0}
+.cake-choices legend{margin:0 0 8px;padding:0}
+.cake-options{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px}
+.cake-options label{position:relative;cursor:pointer}
+.cake-options input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
+.cake-options span{display:flex;align-items:center;justify-content:center;gap:9px;height:100%;min-height:44px;font-size:13px;line-height:1.35;text-align:center;border-radius:7px;border:1px solid #c6c6b8;background:var(--paper);padding:8px 4px;transition:background .22s,border-color .22s}
+.cake-options input:checked+span{background:#e2e8dd;box-shadow:inset 0 0 0 1px var(--ink);border-color:var(--ink);font-weight:600}
+.cake-options input:focus-visible+span{outline:2px solid var(--rust);outline-offset:3px}
+.cake-options .swatch{width:14px;height:14px;border:1px solid #422c2229;border-radius:50%}
+.swatch.vanilla{background:#f6dfa7}
+.swatch.chocolate{background:#6f4032}
+.cake-styles span{padding:5px 5px 8px;display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+.cake-styles input:checked+span::after{content:'';position:absolute;right:9px;top:9px;width:9px;height:15px;border:solid white;border-width:0 2px 2px 0;transform:translate(-5px,1px) rotate(45deg);pointer-events:none}
+.cake-styles input:checked+span::before{content:'';position:absolute;right:7px;top:7px;width:23px;height:23px;border-radius:50%;background:var(--ink);pointer-events:none}
+.cake-styles img{width:100%;height:clamp(58px,5.6vw,80px);object-fit:cover;object-position:center 55%;border-radius:3px}
+.cake-styles label:nth-child(3) img{object-position:center 70%}
+.cake-extras{display:flex;align-items:center;gap:5px 25px;flex-wrap:wrap;margin-block:-7px}
+.cake-extras label{display:flex;align-items:center;gap:8px;min-height:40px;font-size:13px;cursor:pointer}
+.cake-extras small{font-size:11px;color:var(--muted)}
+.cake-extras input{width:18px;height:18px;accent-color:var(--ink);margin:0;cursor:pointer}
+.cake-extras label:has(:disabled){color:var(--muted);cursor:default}
+.cake-extras input:disabled{cursor:default}
+.cake-choices .button{font-size:13px;min-height:52px;padding:12px 21px;gap:14px}
+.cake-submit>span{display:flex;align-items:center;justify-content:center;gap:18px}
+.cake-choices .cake-submit{padding-block:5px;margin-top:4px}
+.cake-submit[aria-busy=true]{cursor:progress;background:var(--ink)}
+.cake-submit:hover .icon{transform:translateX(4px)}
+.cake-help a{white-space:nowrap}
+.cake-help{text-align:center;margin-top:16px}
+.cake-error{color:#932f14}
+.cake-error:empty{display:none}
+.cake-mixing .whisk{transform-origin:22px 28px;animation:stir .38s ease-in-out alternate infinite}
+.cake-mixing .sugar{animation:sprinkle .55s ease-out infinite}
+@keyframes stir{from{transform:translateX(-4px) rotate(-35deg)}to{transform:translateX(6px) rotate(12deg)}}
+@keyframes sprinkle{from{opacity:0;transform:translateY(-5px)}50%{opacity:1}to{opacity:0;transform:translateY(5px)}}
+#cake-quote{padding:clamp(20px,3vw,38px) 0;border-block:1px solid #ccc9ba}
+#cake-quote .eyebrow{color:var(--rust)}
+#cake-total{font-size:clamp(56px,6vw,84px);letter-spacing:-.04em;margin:10px 0 16px;scroll-margin-top:55px}
+#cake-summary{font-size:16px;line-height:1.65}
+.cake-detail{margin:17px 0 24px}
+.cake-actions{display:flex;gap:10px;flex-wrap:wrap}
+.cake-actions .button{flex:auto}
+#cake-copy-status:not(:empty){margin-top:10px}
+#cake-copy-text{width:100%;font:inherit;color:inherit;background:var(--paper);margin-top:10px;padding:10px;border:1px solid var(--line)}
+#edit-cake{margin-top:19px;border:0;background:transparent;padding-inline:0;font-size:13px}
+#edit-cake:hover .icon{transform:translateX(-3px)}
+@media(hover:hover){
+  .cake-options input:hover+span,.cake-counter button:hover:not(:disabled){border-color:var(--ink)}
+  .cake-counter button:hover:not(:disabled){background:var(--paper)}
+}
+@media(min-width:701px) and (max-width:930px){
+  .cake-layout{grid-template-columns:4fr 5fr;column-gap:28px}
+  .cake-frame{height:auto;aspect-ratio:3/4}
+  .cake-options{gap:6px}
+  .cake-options span,.cake-extras label{font-size:12px}
+  .cake-extras{column-gap:14px}
+}
+@media(max-width:700px){
+  .cake-layout{display:flex;flex-direction:column;gap:20px;max-width:510px}
+  .cake-intro,.cake-choices,.cake-example{width:100%}
+  .cake-intro .section-index{font-size:9px}
+  .cake-intro h2{font-size:clamp(41px,12vw,59px)}
+  .cake-example{position:static}
+  .cake-frame{height:clamp(168px,51vw,240px)}
+  .cake-frame img{object-position:50% 54%}
+  .cake-example figcaption{margin-top:10px;gap:6px}
+  .cake-example .eyebrow{font-size:8px;letter-spacing:.11em}
+  .cake-example em{font-size:18px}
+  .cake-options{gap:6px}
+  .cake-options span,.cake-extras label{font-size:12px}
+  .cake-styles span{padding:4px 4px 7px}
+  .cake-styles img{height:clamp(60px,19vw,84px)}
+  .cake-extras{column-gap:16px}
+  .cake-extras label{gap:6px;min-height:44px}
+  .cake-actions .button{padding-inline:13px;font-size:12px;gap:8px}
+  .cake-counter input{width:50px}
+  #cake-total{font-size:clamp(53px,15vw,72px)}
+  .hero-actions{flex-wrap:wrap;row-gap:12px}
+}
+@media(max-width:360px){.cake-extras{column-gap:10px}.cake-styles span{font-size:11px}.cake-counter button{width:38px;height:38px}}
+@media(forced-colors:active){.cake-options input:checked+span{outline:3px solid Highlight;outline-offset:-4px}}

@@ -57,7 +57,13 @@ Photographs are not retouched or cropped in the asset files. CSS frames crop the
 - Scroll reveals run once. The subtle hero movement is limited to 18 px and disabled on small screens or for reduced motion. There is no continuous animation loop or automatic carousel.
 - Social links open the owner’s supplied profiles in a separate tab; no external scripts or video embeds load on the site.
 
-This is a portfolio and introduction. It does not imply an online ordering service or promise prices, availability, delivery, allergen information or professional qualifications.
+## Cake calculator
+
+The [cake calculator](https://amirmojiry.github.io/taste-tale-studio/#cake-estimate) provides an approximate total in euros. Hanieh confirms the final design, date, handover and price. The form places no orders and sends no selections to a server. Visitors can copy the summary and contact the studio separately. Without JavaScript, the contact link and cake portfolio remain available.
+
+The site fetches a single public catalogue on the first estimate. Each row is keyed by sponge, filling, decoration, tier count, lettering and handover. The 25 entries represent 6 through 30 servings. A null value means two tiers are unavailable for that size. The amounts are whole-euro customer totals with any applicable VAT already included. The range is ±5%, or ±10% for a custom theme or two tiers.
+
+To update prices, use the separate private pricing editor offline. Download the public `prices.json`, replace `assets/cakes/prices.json`, run `npm run check` and `npm run build`, and review the new estimates. Only the rounded catalogue belongs in the repository. Keep the editor, business inputs and invoices private. Save a new private copy in the editor to retain changed inputs. There is no live connection to the bookkeeping files or store prices.
 
 ## Attribution and rights
 

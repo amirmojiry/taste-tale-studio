@@ -3,3 +3,7 @@ dist/
 .qa/
 node_modules/
 .DS_Store
+
+# Offline pricing editor and local business data
+Taste-Tale-Pricing*.html
+*.private.json

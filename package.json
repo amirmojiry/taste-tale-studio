@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node --check script.js && node scripts/check.mjs"
+    "check": "node --check script.js && node scripts/check.mjs && node --check assets/cakes/estimator.js && node scripts/check-cakes.mjs"
   },
   "engines": {"node": ">=20"}
 }
